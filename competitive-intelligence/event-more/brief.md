@@ -1,0 +1,21 @@
+# Event More competitive brief
+
+**Reviewed December 10, 2026.** A relevant public webinar or transcript could not be verified. The brief uses founder Severine Meimoun’s recap of the Focus Miami “Event Planners’ Perspectives” panel and Event More’s case studies and service pages. Citations refer to published sections or episode descriptions. No webinar timestamps or slide screenshots are included.
+
+## Key takeaways and competitor claims
+
+- **Positioning.** In her panel recap, Meimoun frames destination management around helping remote teams make the most of time together in person. Event More presents itself as a Miami-based boutique partner for corporate conferences, offsites, and incentives, with direct access to Meimoun and her core team. [Focus Miami panel recap](https://www.linkedin.com/posts/severine-meimoun-71b8b889_eventplanning-destinationmanagement-focusmiami-activity-7483223923468369920-tvob) · [About Us, Global-Scale Experience](https://www.eventmore.us/about-us/) · [Conference Planning, Single Point of Contact](https://www.eventmore.us/conference-meeting-planning/)
+- **Scope and reported strengths.** Event More lists venue contracting, room-block and attrition management, AV coordination, speaker logistics, and onsite operations. At CoMotion Riyadh, it reports managing 155+ VIP delegates and supporting registration at a conference with 3,000+ total attendees. Use this example as evidence of its stated VIP logistics and registration scope. [Conference Planning, Full-Service Conference Planning](https://www.eventmore.us/conference-meeting-planning/) · [Case Studies, CoMotion Riyadh](https://www.eventmore.us/case-studies/)
+- **Pricing signals.** Event More says it quotes conference work by scope and uses one consolidated invoice while paying vendors on the client’s behalf. It also claims its Miami vendor relationships can secure better rates and service than booking direct. Fees, markups, vendor quote access, and the rate advantage are unverified. [Home, How does billing work?](https://www.eventmore.us/) · [Conference Planning, Deep Miami Vendor Network and Conference Planning FAQ](https://www.eventmore.us/conference-meeting-planning/)
+- **Likely buyers.** Inference from the offer: corporate event and marketing leaders sourcing a Miami conference partner, plus executive operations or people leaders planning in-person gatherings for distributed teams. [Home, Frequently Asked Questions](https://www.eventmore.us/) · [Conference Planning, Full-Service Conference Planning](https://www.eventmore.us/conference-meeting-planning/)
+- **Open questions.** For a multitrack conference, ask for a comparable program and confirm who owned show calling, breakout production, and final invoice reconciliation. The CoMotion case study leaves ownership of those workstreams open. [Case Studies, CoMotion Riyadh, What We Handled](https://www.eventmore.us/case-studies/)
+
+## How to use this on a call
+
+Use this when an event or marketing leader is comparing agencies for a South Florida conference with 100+ attendees.
+
+- **Talk track.** “Let’s compare what finance can see from the first estimate through final reconciliation. PSG Events can walk you through who approves changes and how we tie approved scope to actual spend. Event Forensics™ is PSG Events’ strategic process and methodology for identifying and verifying savings opportunities.”
+- **Discovery.** “Which vendor costs caused surprises last year? What does procurement need to see before approving a venue or AV commitment?”
+- **Objection — ‘One invoice sounds easier.’** “One invoice can simplify payment. Let’s look at a redacted example and check whether finance can trace each venue and AV charge to the underlying quote, approvals, and final invoice.”
+- **Questions to ask both agencies.** “If room pickup runs below forecast two weeks before cutoff, who brings us the options and what dollar exposure will we see? Who owns show calling on the main stage and technical coverage in each breakout room?”
+- **Landmines.** Avoid implying that consolidated billing hides fees. Keep total conference attendance separate from the vendor’s assigned scope. Ask for comparable evidence before making a claim about rate advantages, staffing depth, or savings.
